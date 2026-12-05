@@ -58,11 +58,11 @@ Powered by \*\*Auctionator\*\* • Zero CPU bloat (\~220 KB RAM) • Full \*\*EN
 
 
 
-\* \*\*\[CapGuard Forever](https://curseforge.com)\*\* — Class/spec stat cap tracker \& smart gear comparison tooltips
+* **[CapGuard Forever](https://www.curseforge.com/wow/addons/capguard-forever)** — Class/spec stat cap tracker & smart gear comparison tooltips
 
-\* \*\*\[MilestonesForever](https://curseforge.com)\*\* — Interactive progression guide for class quests, attunements, zones \& custom Forever dungeons
+* **[MilestonesForever](https://www.curseforge.com/wow/addons/milestonesforever)** — Interactive progression guide for class quests, attunements, zones & custom Forever dungeons
 
-\* \*\*\[ForeverReady](https://curseforge.com)\*\* — One-click pre-dungeon \& raid readiness traffic light
+* **[ForeverReady](https://www.curseforge.com/wow/addons/foreverready)** — One-click pre-dungeon & raid readiness traffic light
 
 
 
@@ -76,5 +76,6 @@ Powered by \*\*Auctionator\*\* • Zero CPU bloat (\~220 KB RAM) • Full \*\*EN
 
 All addons are \*\*100% free\*\* and open-source.  
 
-Feedback, bug reports, and optional coffee support: \*\*\[Boosty](https://boosty.to)\*\*
+Feedback, bug reports, and optional coffee support:  **[Boosty](https://boosty.to/good_day_wow)**
+
 
