@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: FarmLedger
+## Notes: Auction median & peak price advisor with favorites, filters, net-of-cut profit, smart undercut and Gold/Hour & Scarce gather tracker. |cff00ff96Requires Auctionator for market scans.|r
+## Notes-ruRU: Советник цен аукциона с избранным, фильтрами, чистым доходом после комиссии, умной подрезкой + счётчик Золота в час и статистики сбора (Scarce). |cff00ff96Для авто-скана цен требуется Auctionator.|r
+## Author: Good_day_WoW (Хорошего Дня)
+## Version: 2.0
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+## OptionalDeps: Auctionator
+## SavedVariables: FarmLedgerDB
+
+Core.lua
